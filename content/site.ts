@@ -147,7 +147,7 @@ export const home = {
       { text: ", ", bold: false },
       { text: "leidenschaftliche Fitnesstrainerin", bold: true },
       {
-        text: " und aktuell in Ausbildung zur Heilpraktikerin. Ich habe dieses Unternehmen gegründet, weil ich selbst jahrelang nach ",
+        text: " und Heilpraktikerin. Ich habe dieses Unternehmen gegründet, weil ich selbst jahrelang nach ",
         bold: false,
       },
       { text: "individuellen Antworten", bold: true },
@@ -297,10 +297,10 @@ export const home = {
   aboutTeaser: {
     eyebrow: "Über mich",
     intro:
-      "Ich bin Milva März – Biochemikerin B.Sc., seit Jahren in der Fitness- und Gesundheitsbranche und aktuell in Ausbildung zur Heilpraktikerin.",
+      "Ich bin Milva März – Biochemikerin B.Sc., Heilpraktikerin und seit Jahren in der Fitness- und Gesundheitsbranche tätig.",
     highlight: "Mich interessiert nicht nur, dass etwas im Körper passiert, sondern warum.",
     closing: "Genau das gebe ich in der Beratung weiter.",
-    qualifikationen: "Biochemikerin B.Sc. · Fitnesstrainerin · in Ausbildung zur Heilpraktikerin",
+    qualifikationen: "Biochemikerin B.Sc. · Fitnesstrainerin · Heilpraktikerin",
   },
   finalCta: {
     eyebrow: "Kostenlos & unverbindlich",
@@ -731,10 +731,16 @@ export const ueberMich = {
   },
   person: {
     eyebrow: "Über mich",
-    name: "Milva März",
-    role: "Biochemikerin B.Sc. · in Ausbildung zur Heilpraktikerin",
+    name: "Hallo, ich bin Milva.",
+    role: "Milva März · Biochemikerin B.Sc. · Heilpraktikerin",
+    quote: "Mein Lieblingswort ist vermutlich: Warum?",
     body: [
-      "Ich bin Milva März. Nach dem Biochemie-Studium (B.Sc.) hat mich eine Frage nicht losgelassen: Warum laufen bestimmte Prozesse im Körper so ab – und nicht nur, dass sie es tun. Parallel habe ich jahrelang in der Fitness- und Gesundheitsbranche gearbeitet und gesehen, wie oft gutes Wissen an der Umsetzung scheitert. Aktuell bin ich in Ausbildung zur Heilpraktikerin.",
+      "Ich bin ein Mensch, der ziemlich viele Fragen stellt. Und meistens folgt auf eine Antwort direkt die nächste Frage. Ich möchte Dinge nicht einfach wissen – ich möchte sie verstehen.",
+      "Genau diese Neugier hat mich zur Biochemie geführt. Mich fasziniert, wie unglaublich komplex unser Körper ist, wie viele Prozesse ineinandergreifen und wie eine Veränderung an einer Stelle Auswirkungen auf ganz andere Bereiche haben kann.",
+      "Durch meine langjährige Arbeit in der Fitness- und Gesundheitsbranche habe ich aber auch gelernt, dass der Mensch weit mehr ist als seine Biochemie. Hinter jedem Laborwert, jedem Symptom und jeder Krankengeschichte steht ein individueller Mensch mit seiner eigenen Geschichte.",
+      "Heute verbinde ich als Biochemikerin und Heilpraktikerin meine wissenschaftliche Neugier mit der Arbeit am Menschen. Ich hinterfrage, recherchiere, suche nach Zusammenhängen und bin auch bereit, meine eigenen Hypothesen wieder zu verwerfen.",
+      "Was mich antreibt, ist nicht das Versprechen einer einfachen Lösung für komplexe Beschwerden. Vielmehr möchte ich gemeinsam mit meinen Patientinnen und Patienten verstehen, was in ihrem Körper passiert, und daraus sinnvolle, individuelle und alltagstaugliche Möglichkeiten entwickeln.",
+      "Denn ich glaube, dass Verständnis ein wichtiger Bestandteil von Gesundheit ist.",
     ],
   },
   biochemie: {

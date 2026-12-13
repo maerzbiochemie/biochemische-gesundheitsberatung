@@ -56,6 +56,9 @@ export default function UeberMichPage() {
             <Eyebrow>{person.eyebrow}</Eyebrow>
             <h2 className="font-display mt-5 text-4xl">{person.name}</h2>
             <p className="mt-1 text-[var(--color-sage-deep)]">{person.role}</p>
+            <blockquote className="font-display mt-6 text-2xl leading-snug text-[var(--color-ink)]">
+              „{person.quote}“
+            </blockquote>
             <div className="mt-6 space-y-4 text-[var(--color-ink-soft)]">
               {person.body.map((p) => (
                 <p key={p}>
