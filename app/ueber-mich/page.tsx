@@ -19,15 +19,15 @@ export default function UeberMichPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-[var(--color-cream)] pb-16 pt-32 md:pb-24 md:pt-44">
+      <section className="page-hero">
         <div className="container-x">
           <Reveal>
             <Eyebrow>{hero.eyebrow}</Eyebrow>
           </Reveal>
-          <Reveal as="h1" delay={80} className="font-display mt-7 max-w-4xl text-[2.4rem] leading-[1.06] sm:text-5xl lg:text-[3.6rem]">
+          <Reveal as="h1" delay={80} className="font-display page-hero-title">
             {hero.title}
           </Reveal>
-          <Reveal delay={160} className="mt-8 max-w-2xl space-y-4 text-lg text-[var(--color-ink-soft)]">
+          <Reveal delay={160} className="page-hero-body">
             {hero.body.map((p) => (
               <p key={p}>
                 <Glossary>{p}</Glossary>
@@ -54,7 +54,7 @@ export default function UeberMichPage() {
           </Reveal>
           <Reveal delay={120} className="md:col-span-6 md:col-start-7">
             <Eyebrow>{person.eyebrow}</Eyebrow>
-            <h2 className="font-display mt-5 text-4xl">{person.name}</h2>
+            <h2 className="font-display section-title mt-5">{person.name}</h2>
             <p className="mt-1 text-[var(--color-sage-deep)]">{person.role}</p>
             <blockquote className="font-display mt-6 text-2xl leading-snug text-[var(--color-ink)]">
               „{person.quote}“
@@ -81,7 +81,7 @@ export default function UeberMichPage() {
             „{anders.statement}“
           </p>
         </Reveal>
-        <div className="mx-auto mt-12 grid max-w-3xl gap-5 text-[var(--color-ink-soft)] md:text-lg">
+        <div className="mx-auto mt-12 grid max-w-4xl gap-5 text-[var(--color-ink-soft)] md:text-lg">
           {anders.body.map((p) => (
             <Reveal key={p}>
               <p>{p}</p>
@@ -96,7 +96,7 @@ export default function UeberMichPage() {
           <div className="md:col-span-5">
             <Reveal>
               <Eyebrow>{biochemie.eyebrow}</Eyebrow>
-              <h2 className="font-display mt-6 text-4xl leading-tight md:text-5xl">
+              <h2 className="font-display mt-6 section-title">
                 {biochemie.title}
               </h2>
             </Reveal>
@@ -110,7 +110,7 @@ export default function UeberMichPage() {
               </p>
                 ))}
               </div>
-              <blockquote className="font-display mt-8 rounded-[var(--radius-card)] bg-[var(--color-walnut)] px-7 py-8 text-2xl leading-snug text-[var(--color-paper)] md:px-9 md:py-9">
+              <blockquote className="font-display mt-8 rounded-[var(--radius-card)] bg-[var(--color-forest)] px-7 py-8 text-2xl leading-snug text-[var(--color-paper)] md:px-9 md:py-9">
                 {biochemie.pullquote}
               </blockquote>
             </Reveal>
@@ -148,8 +148,8 @@ export default function UeberMichPage() {
           <Reveal>
             <Eyebrow>{verlauf.eyebrow}</Eyebrow>
           </Reveal>
-          <Reveal delay={80} className="mt-6 max-w-2xl">
-            <p className="rounded-[var(--radius-card)] border border-[var(--color-terra)]/40 bg-[var(--color-cream)] px-6 py-5 text-lg text-[var(--color-ink)]">
+          <Reveal delay={80} className="mt-6 max-w-4xl">
+            <p className="rounded-[var(--radius-card)] border border-[var(--color-sage-soft)] bg-[var(--color-sage-mist)] px-6 py-5 text-lg text-[var(--color-ink)]">
               {verlauf.disclaimer}
             </p>
           </Reveal>
@@ -159,14 +159,14 @@ export default function UeberMichPage() {
               return (
                 <Reveal key={step} as="li" delay={i * 90} className="flex gap-5 sm:gap-7">
                   <div className="flex flex-col items-center" aria-hidden>
-                    <span className="mt-1.5 h-3.5 w-3.5 shrink-0 rounded-full border-2 !border-[var(--color-terra)] bg-[var(--color-paper)]" />
-                    {!isLast && <span className="w-px flex-1 bg-[var(--color-terra)]/35" />}
+                    <span className="mt-1.5 h-3.5 w-3.5 shrink-0 rounded-full border-2 !border-[var(--color-sage-deep)] bg-[var(--color-paper)]" />
+                    {!isLast && <span className="w-px flex-1 bg-[var(--color-sage-deep)]/35" />}
                   </div>
                   <div className={isLast ? "pb-1" : "pb-10"}>
-                    <span className="marker-num !text-[var(--color-terra)]">
+                    <span className="marker-num !text-[var(--color-sage-deep)]">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <p className="mt-2 max-w-xl text-[var(--color-ink-soft)]">{step}</p>
+                    <p className="mt-2 max-w-3xl text-[var(--color-ink-soft)]">{step}</p>
                   </div>
                 </Reveal>
               );
@@ -177,9 +177,9 @@ export default function UeberMichPage() {
 
       {/* Wofür ich stehe — Wertekacheln (ohne Nummerierung) */}
       <Section tone="cream">
-        <Reveal className="max-w-2xl">
+        <Reveal className="max-w-4xl">
           <Eyebrow>{werte.eyebrow}</Eyebrow>
-          <h2 className="font-display mt-6 text-4xl md:text-5xl">{werte.title}</h2>
+          <h2 className="font-display mt-6 section-title">{werte.title}</h2>
         </Reveal>
         <div className="mt-14 grid gap-6 sm:grid-cols-2">
           {werte.items.map((item, i) => (
@@ -202,7 +202,7 @@ export default function UeberMichPage() {
             <Portrait src={profilPhoto} alt="Milva März" ratio="aspect-[4/5]" sizes="(max-width: 768px) 100vw, 33vw" />
           </Reveal>
           <Reveal delay={120} className="md:col-span-7 md:col-start-6">
-            <blockquote className="font-display text-3xl leading-snug text-[var(--color-ink)] md:text-4xl">
+            <blockquote className="font-display card-title">
               „{vision.statement}“
             </blockquote>
             <p className="mt-6 text-lg text-[var(--color-ink-soft)]">{vision.body}</p>
@@ -211,19 +211,19 @@ export default function UeberMichPage() {
       </Section>
 
       {/* Final CTA */}
-      <section className="bg-[var(--color-ink)] text-[var(--color-paper)]">
+      <section className="bg-[var(--color-forest)] text-[var(--color-paper)]">
         <div className="container-x py-24 md:py-32">
-          <Reveal className="mx-auto max-w-3xl text-center">
+          <Reveal className="mx-auto max-w-4xl text-center">
             <div className="flex justify-center [&_.eyebrow]:!text-[var(--color-sage-soft)]">
               <Eyebrow>{finalCta.eyebrow}</Eyebrow>
             </div>
-            <h2 className="font-display mt-6 text-4xl md:text-5xl">{finalCta.title}</h2>
-            <p className="mx-auto mt-6 max-w-xl text-[var(--color-paper)]/70">{finalCta.body}</p>
+            <h2 className="font-display mt-6 section-title">{finalCta.title}</h2>
+            <p className="mx-auto mt-6 max-w-3xl text-[var(--color-paper)]/70">{finalCta.body}</p>
             <div className="mt-10 flex justify-center">
               <BookingButton
                 tone="dark"
                 align="center"
-                className="!bg-[var(--color-paper)] !text-[var(--color-ink)] hover:!bg-[var(--color-sage-soft)]"
+                className="!bg-[var(--color-paper)] !text-[var(--color-forest)] hover:!bg-[var(--color-sage-soft)]"
               />
             </div>
           </Reveal>

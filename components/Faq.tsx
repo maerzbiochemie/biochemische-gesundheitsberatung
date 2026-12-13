@@ -49,7 +49,7 @@ export function Faq({ items }: { items: readonly FaqItem[] }) {
               hidden={!isOpen}
               className="overflow-hidden"
             >
-              <div className="max-w-2xl space-y-3 pb-7 text-[var(--color-ink-soft)]">
+              <div className="max-w-4xl space-y-3 pb-7 text-[var(--color-ink-soft)]">
                 {item.a.map((p) => (
                   <p key={p}>
                     <Glossary>{p}</Glossary>

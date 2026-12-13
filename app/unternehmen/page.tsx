@@ -18,7 +18,7 @@ export default function UnternehmenPage() {
   return (
     <>
       {/* 1. Hero */}
-      <section className="relative overflow-hidden bg-[var(--color-cream)] pb-16 pt-32 md:pb-20 md:pt-44">
+      <section className="page-hero">
         {/* Blasse DNA-Doppelhelix, senkrecht über die gesamte Abschnittshöhe am rechten Rand, hinter der Karte */}
         <div
           aria-hidden
@@ -42,17 +42,17 @@ export default function UnternehmenPage() {
               <Reveal
                 as="h1"
                 delay={80}
-                className="font-display max-w-2xl text-[2.1rem] leading-[1.1] text-[var(--color-sage-deep)] sm:text-5xl lg:text-[3.2rem]"
+                className="font-display page-hero-title !mt-0 !max-w-2xl"
               >
                 {hero.title}
               </Reveal>
               <Reveal
                 delay={140}
-                className="font-display mt-6 max-w-xl text-xl text-[var(--color-sage-deep)] md:text-2xl"
+                className="font-display page-hero-sub"
               >
                 {hero.subtitle}
               </Reveal>
-              <Reveal delay={200} className="mt-8 max-w-xl space-y-4 text-lg text-[var(--color-ink)]">
+              <Reveal delay={200} className="page-hero-body">
                 {hero.body.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
@@ -60,11 +60,11 @@ export default function UnternehmenPage() {
               <Reveal delay={260} className="mt-9">
                 <BookingButton
                   label={hero.ctaLabel}
-                  className="!bg-[var(--color-sage-deep)] !text-[var(--color-paper)] hover:!bg-[var(--color-ink)]"
+                  className="!bg-[var(--color-sage-deep)] !text-[var(--color-paper)] hover:!bg-[var(--color-forest)]"
                   hideNote
                 />
               </Reveal>
-              <Reveal delay={300} className="mt-7 text-sm text-[var(--color-muted)]">
+              <Reveal delay={300} className="mt-7 text-base text-[var(--color-muted)]">
                 {hero.competenceLine}
               </Reveal>
               <Reveal delay={330} className="mt-3">
@@ -74,29 +74,29 @@ export default function UnternehmenPage() {
 
             {/* Rechte Kachel ~45% */}
             <Reveal delay={160}>
-              <div className="rounded-[var(--radius-card)] border border-[var(--color-sage-deep)] bg-[var(--color-sage-mist)]/75 p-8 md:p-9">
+              <div className="card-tint p-8 md:p-9">
                 {hero.tile.blocks.map((block, i) => (
                   <div
                     key={block.title}
-                    className={i > 0 ? "mt-7 border-t border-[var(--color-sage-deep)]/15 pt-7" : ""}
+                    className={i > 0 ? "mt-7 border-t border-[var(--color-line)] pt-7" : ""}
                   >
-                    <h2 className="font-display text-3xl leading-snug text-[var(--color-ink)] md:text-4xl">
+                    <h2 className="font-display card-title">
                       {block.title}
                     </h2>
-                    <p className="mt-2 text-base text-[var(--color-sage-deep)] md:text-lg">
+                    <p className="mt-2 text-lg text-[var(--color-sage-deep)] md:text-lg">
                       {block.subtitle}
                     </p>
                     <ul className="mt-5 space-y-3">
                       {block.items.map((item) => (
-                        <li key={item} className="text-base leading-snug text-[var(--color-ink)]">
+                        <li key={item} className="text-lg leading-snug text-[var(--color-ink)]">
                           {item}
                         </li>
                       ))}
                     </ul>
                   </div>
                 ))}
-                <div className="mt-7 border-t border-[var(--color-sage-deep)]/15 pt-5">
-                  <p className="text-sm text-[var(--color-walnut)]">{hero.tile.footnote}</p>
+                <div className="mt-7 border-t border-[var(--color-line)] pt-5">
+                  <p className="text-base text-[var(--color-slate)]">{hero.tile.footnote}</p>
                 </div>
               </div>
             </Reveal>
@@ -122,11 +122,11 @@ export default function UnternehmenPage() {
 
         <div className="container-wide relative z-10">
           <Reveal>
-            <span className="inline-flex items-center gap-2.5 text-sm font-medium uppercase tracking-[0.22em] text-[var(--color-sage-deep)]">
+            <span className="inline-flex items-center gap-2.5 text-base font-medium uppercase tracking-[0.22em] text-[var(--color-sage-deep)]">
               {leistungen.eyebrow}
               <span className="h-px w-6 bg-[var(--color-sage-soft)]" aria-hidden />
             </span>
-            <h2 className="font-display mt-4 max-w-[1000px] text-4xl text-[var(--color-ink)] md:text-5xl lg:text-[3.375rem]">
+            <h2 className="font-display mt-4 max-w-[1000px] section-title">
               {leistungen.title.map((line) => (
                 <span key={line} className="block">
                   {line}
@@ -142,17 +142,17 @@ export default function UnternehmenPage() {
             {/* Medical Writing */}
             <Reveal className="lg:col-start-1 lg:row-start-1">
               <div
-                className="h-full rounded-[var(--radius-card)] border bg-[var(--color-rose-mist)] p-8"
-                style={{ borderColor: "var(--color-sage-deep)" }}
+                className="h-full card-tint p-8"
+                style={{ borderColor: "var(--color-sage-soft)" }}
               >
-                <h3 className="font-display text-3xl leading-snug text-[var(--color-ink)] md:text-4xl lg:text-[2.875rem]">
+                <h3 className="font-display card-title">
                   {leistungen.medicalWriting.title}
                 </h3>
                 <p className="mt-2 text-lg leading-snug text-[var(--color-ink)] md:text-xl lg:text-[1.375rem]">
                   {leistungen.medicalWriting.subtitle}
                 </p>
-                <div className="mt-4 border-t border-[var(--color-sage-deep)]/15 pt-4">
-                  <p className="text-base leading-snug text-[var(--color-ink)] md:text-lg lg:text-xl">
+                <div className="mt-4 border-t border-[var(--color-line)] pt-4">
+                  <p className="text-lg leading-snug text-[var(--color-ink)] md:text-lg lg:text-xl">
                     {leistungen.medicalWriting.body}
                   </p>
                 </div>
@@ -162,20 +162,20 @@ export default function UnternehmenPage() {
             {/* Fachliche Beratung — hohe Karte rechts, bündig mit der Blog-Karte */}
             <Reveal delay={90} className="lg:col-start-2 lg:row-start-1 lg:row-span-2">
               <div
-                className="h-full rounded-[var(--radius-card)] border bg-[var(--color-sage-mist)]/75 p-8"
-                style={{ borderColor: "var(--color-sage-deep)" }}
+                className="h-full card-tint p-8"
+                style={{ borderColor: "var(--color-sage-soft)" }}
               >
-                <h3 className="font-display text-3xl leading-snug text-[var(--color-ink)] md:text-4xl lg:text-[2.875rem]">
+                <h3 className="font-display card-title">
                   {leistungen.beratung.title}
                 </h3>
                 <p className="mt-2 text-lg leading-snug text-[var(--color-ink)] md:text-xl lg:text-[1.375rem]">
                   {leistungen.beratung.subtitle}
                 </p>
-                <ul className="mt-4 divide-y divide-[var(--color-sage-deep)]/15 border-t border-[var(--color-sage-deep)]/15">
+                <ul className="mt-4 divide-y divide-[var(--color-line)] border-t border-[var(--color-line)]">
                   {leistungen.beratung.items.map((item) => (
                     <li
                       key={item}
-                      className="py-3.5 text-base leading-snug text-[var(--color-ink)] md:text-lg lg:whitespace-nowrap lg:text-xl"
+                      className="py-3.5 text-lg leading-snug text-[var(--color-ink)] md:text-lg lg:whitespace-nowrap lg:text-xl"
                     >
                       {item}
                     </li>
@@ -186,9 +186,9 @@ export default function UnternehmenPage() {
 
             {/* Blog-Teaser */}
             <Reveal delay={150} className="lg:col-start-1 lg:row-start-2">
-              <div className="flex flex-col gap-5 rounded-[var(--radius-card)] bg-[var(--color-sage-dim)] p-8 lg:flex-row lg:items-center lg:justify-between">
+              <div className="flex flex-col gap-5 rounded-[var(--radius-card)] bg-[var(--color-sage-mist)] p-8 lg:flex-row lg:items-center lg:justify-between">
                 <div className="min-w-0 flex-1">
-                  <p className="text-sm font-medium uppercase tracking-[0.22em] text-[var(--color-sage-deep)]">
+                  <p className="text-base font-medium uppercase tracking-[0.22em] text-[var(--color-sage-deep)]">
                     {leistungen.blog.eyebrow}
                   </p>
                   <p className="font-display mt-2 text-xl leading-snug text-[var(--color-ink)] md:text-2xl">
@@ -196,8 +196,8 @@ export default function UnternehmenPage() {
                   </p>
                 </div>
                 <span
-                  className="inline-flex flex-none items-center self-start rounded-full border px-4 py-2 text-base text-[var(--color-sage-deep)] lg:self-center"
-                  style={{ borderColor: "var(--color-sage-deep)" }}
+                  className="inline-flex flex-none items-center self-start rounded-full border px-4 py-2 text-lg text-[var(--color-sage-deep)] lg:self-center"
+                  style={{ borderColor: "var(--color-sage-soft)" }}
                 >
                   {leistungen.blog.badge}
                 </span>
@@ -219,7 +219,7 @@ export default function UnternehmenPage() {
         <div className="container-x">
           <Reveal>
             <Eyebrow>{zusammenarbeit.eyebrow}</Eyebrow>
-            <h2 className="font-display mt-4 text-[2.2rem] leading-[1.1] text-[var(--color-ink)] sm:text-4xl lg:text-[3.25rem]">
+            <h2 className="font-display mt-4 section-title">
               {zusammenarbeit.title}
             </h2>
             <p className="mt-3 text-lg text-[var(--color-sage-deep)] md:text-xl">{zusammenarbeit.intro}</p>
@@ -243,7 +243,7 @@ export default function UnternehmenPage() {
                   </p>
                   <p
                     className="text-[1.1rem] leading-snug text-[var(--color-ink)] lg:border-l lg:pl-6"
-                    style={{ borderColor: "rgba(40, 79, 59, 0.4)" }}
+                    style={{ borderColor: "var(--color-sage-soft)" }}
                   >
                     {row.body}
                   </p>
@@ -263,7 +263,7 @@ export default function UnternehmenPage() {
             })}
           </div>
 
-          <p className="mt-4 text-sm text-[var(--color-muted)]">{zusammenarbeit.priceNote}</p>
+          <p className="mt-4 text-base text-[var(--color-muted)]">{zusammenarbeit.priceNote}</p>
 
           <Reveal
             delay={280}
@@ -294,17 +294,17 @@ export default function UnternehmenPage() {
         <div className="container-x">
           <Reveal className="rounded-[var(--radius-card)] border border-[var(--color-line)] bg-[var(--color-paper)] px-8 py-12 md:px-14 md:py-16">
             <Eyebrow>{kontakt.eyebrow}</Eyebrow>
-            <h2 className="font-display mt-6 max-w-2xl text-4xl text-[var(--color-ink)] md:text-5xl">
+            <h2 className="font-display mt-6 max-w-4xl section-title">
               {kontakt.title}
             </h2>
-            <p className="mt-6 max-w-xl text-lg text-[var(--color-walnut)]">{kontakt.body}</p>
+            <p className="mt-6 max-w-3xl text-lg text-[var(--color-slate)]">{kontakt.body}</p>
             <div className="mt-9">
               <BookingButton
                 label={kontakt.ctaLabel}
-                className="!bg-[var(--color-sage-deep)] !text-[var(--color-paper)] hover:!bg-[var(--color-ink)]"
+                className="!bg-[var(--color-sage-deep)] !text-[var(--color-paper)] hover:!bg-[var(--color-forest)]"
               />
             </div>
-            <p className="mt-6 text-sm text-[var(--color-muted)]">{kontakt.note}</p>
+            <p className="mt-6 text-base text-[var(--color-muted)]">{kontakt.note}</p>
           </Reveal>
         </div>
       </section>

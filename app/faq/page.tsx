@@ -16,15 +16,15 @@ export default function FaqPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-[var(--color-cream)] pb-12 pt-32 md:pb-16 md:pt-44">
+      <section className="page-hero">
         <div className="container-x">
           <Reveal>
             <Eyebrow>{faq.eyebrow}</Eyebrow>
           </Reveal>
-          <Reveal as="h1" delay={80} className="font-display mt-7 max-w-4xl text-[2.4rem] leading-[1.06] sm:text-5xl lg:text-[3.6rem]">
+          <Reveal as="h1" delay={80} className="font-display page-hero-title">
             {faq.title}
           </Reveal>
-          <Reveal delay={160} className="mt-6 max-w-2xl text-lg text-[var(--color-ink-soft)]">
+          <Reveal delay={160} className="page-hero-body">
             <Glossary>{faq.subtitle}</Glossary>
           </Reveal>
         </div>

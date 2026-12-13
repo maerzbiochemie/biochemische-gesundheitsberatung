@@ -13,17 +13,17 @@ export const metadata: Metadata = {
 
 export default function KontaktPage() {
   return (
-    <section className="bg-[var(--color-cream)] pb-24 pt-32 md:pb-32 md:pt-44">
+    <section className="page-hero !pb-24 md:!pb-32">
       <div className="container-x">
         <div className="grid gap-12 md:grid-cols-12 md:gap-10">
           {/* Left column */}
           <div className="md:col-span-5">
             <Reveal>
               <Eyebrow>{kontakt.hero.eyebrow}</Eyebrow>
-              <h1 className="font-display mt-7 text-[2.4rem] leading-[1.06] sm:text-5xl">
+              <h1 className="font-display page-hero-title">
                 {kontakt.hero.title}
               </h1>
-              <div className="mt-6 space-y-4 text-lg text-[var(--color-ink-soft)]">
+              <div className="page-hero-body">
                 {kontakt.hero.body.map((p) => (
                   <p key={p}>{p}</p>
                 ))}
@@ -41,14 +41,14 @@ export default function KontaktPage() {
                   </span>
                   <div>
                     <h3 className="font-display text-lg">{step.title}</h3>
-                    <p className="mt-1 text-sm text-[var(--color-muted)]">{step.body}</p>
+                    <p className="mt-1 text-base text-[var(--color-muted)]">{step.body}</p>
                   </div>
                 </div>
               ))}
             </Reveal>
 
             <Reveal delay={200} className="mt-10 border-t border-[var(--color-line)] pt-6">
-              <p className="text-sm text-[var(--color-muted)]">{kontakt.emailIntro}</p>
+              <p className="text-base text-[var(--color-muted)]">{kontakt.emailIntro}</p>
               <a
                 href={`mailto:${site.email}`}
                 className="link-underline mt-1 inline-block max-w-full break-all text-lg text-[var(--color-sage-deep)]"
@@ -69,8 +69,8 @@ export default function KontaktPage() {
         {/* External Calendly booking — linked only, never embedded */}
         <Reveal delay={120} className="mt-16 border-t border-[var(--color-line)] pt-12 md:mt-20 md:pt-16">
           <Eyebrow>{kontakt.booking.eyebrow}</Eyebrow>
-          <h2 className="font-display mt-5 text-3xl md:text-4xl">{kontakt.booking.title}</h2>
-          <p className="mt-3 max-w-2xl text-[var(--color-ink-soft)]">{kontakt.booking.body}</p>
+          <h2 className="font-display mt-5 card-title">{kontakt.booking.title}</h2>
+          <p className="mt-3 max-w-4xl text-[var(--color-ink-soft)]">{kontakt.booking.body}</p>
           <div className="mt-8">
             <BookingButton />
           </div>

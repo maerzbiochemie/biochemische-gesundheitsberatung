@@ -245,7 +245,7 @@ export default function HomePage() {
                     {home.system.buttonLabel}
                   </ButtonLink>
                 </div>
-                <p className="mt-5 max-w-[480px] text-sm leading-relaxed text-[var(--color-ink-soft)]">
+                <p className="mt-5 max-w-[480px] text-base leading-relaxed text-[var(--color-ink-soft)]">
                   {home.system.note}
                 </p>
               </Reveal>
@@ -385,9 +385,9 @@ export default function HomePage() {
 
       {/* --------------------------------------------------------------- FAQ */}
       <Section tone="deep" id="faq">
-        <Reveal className="max-w-2xl">
+        <Reveal className="max-w-4xl">
           <Eyebrow>{faq.eyebrow}</Eyebrow>
-          <h2 className="font-display mt-6 text-4xl md:text-5xl">{faq.title}</h2>
+          <h2 className="font-display mt-6 section-title">{faq.title}</h2>
           <p className="mt-6 text-lg text-[var(--color-ink-soft)]">{faq.subtitle}</p>
         </Reveal>
         <Faq items={faq.items.slice(0, 5)} />

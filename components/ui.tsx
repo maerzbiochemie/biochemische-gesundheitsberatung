@@ -120,13 +120,13 @@ export function Section({
     tone === "paper"
       ? "bg-[var(--color-paper)]"
       : tone === "ink"
-        ? "bg-[var(--color-ink)] text-[var(--color-paper)]"
+        ? "bg-[var(--color-forest)] text-[var(--color-paper)]"
         : tone === "deep"
           ? "bg-[var(--color-cream-deep)]"
           : tone === "sage"
-            ? "bg-[var(--color-sage-mist)]"
+            ? "bg-[var(--color-cream-deep)]"
             : tone === "sand"
-              ? "bg-[var(--color-sand-soft)]"
+              ? "bg-[var(--color-cream-deep)]"
               : "bg-[var(--color-cream)]";
   const paddingClass = padding === "tight" ? "py-14 md:py-20 lg:py-24" : "py-20 md:py-28 lg:py-32";
   return (
