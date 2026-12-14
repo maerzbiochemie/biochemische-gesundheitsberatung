@@ -43,7 +43,8 @@ export default function HomePage() {
               <Reveal>
                 <p className="eyebrow">{home.hero.eyebrow}</p>
                 <h1 className="font-display hero-title">
-                  <WordReveal as="span" text={home.hero.title} delay={0.15} />
+                  <WordReveal as="span" text={home.hero.titleLead} delay={0.15} />{" "}
+                  <WordReveal as="span" text={home.hero.titleAccent} delay={0.6} className="hero-title-accent" />
                 </h1>
               </Reveal>
 
@@ -66,7 +67,7 @@ export default function HomePage() {
               </Reveal>
             </div>
 
-            <div aria-hidden className="hero-illustration">
+            <div aria-hidden className="hero-illustration hero-dna-float">
               <Image src={heroDna} alt="" aria-hidden fill sizes="(min-width: 1024px) 30vw, 0px" />
             </div>
           </div>

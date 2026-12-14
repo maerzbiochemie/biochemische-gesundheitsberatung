@@ -245,7 +245,7 @@ body {
   transform: translateY(-2px);
 }
 .btn-primary {
-  background: var(--color-ink);
+  background: var(--color-forest);
   color: var(--color-paper);
 }
 .btn-primary:hover {
@@ -546,6 +546,24 @@ body {
 }
 .hero-illustration {
   display: none;
+}
+.hero-title-accent {
+  color: var(--color-sage);
+  background: linear-gradient(transparent 64%, var(--color-sage-dim) 64%, var(--color-sage-dim) 90%, transparent 90%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+/* Die gezeichnete DNA schwebt und wiegt sich ganz leicht. */
+.hero-dna-float {
+  animation: dna-float 9s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+@keyframes dna-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(1.5deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-dna-float { animation: none; }
 }
 .hero-title {
   margin-top: 1.5rem;

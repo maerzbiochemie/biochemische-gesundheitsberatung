@@ -110,7 +110,9 @@ export const home = {
   // Issue-Kommentar).
   hero: {
     eyebrow: "Biochemische Gesundheitsberatung",
-    title: "Wenn Sie viele Antworten bekommen – aber noch keine klare Richtung haben.",
+    // Wortlaut unverändert, nur für die farbige Hervorhebung geteilt.
+    titleLead: "Wenn Sie viele Antworten bekommen – aber noch keine",
+    titleAccent: "klare Richtung haben.",
     subtitle: "Gesundheit braucht nicht mehr Informationen – sondern bessere Einordnung.",
     description:
       "Ich helfe Ihnen, Zusammenhänge zu verstehen, Informationen wissenschaftlich einzuordnen und daraus sinnvolle nächste Schritte abzuleiten.",
@@ -846,36 +848,44 @@ export const ueberMich = {
 export const b2b = {
   hero: {
     eyebrow: "Für Unternehmen & Fachpersonen",
-    title: "Medical Writing & Fachberatung mit biochemischer Expertise.",
-    subtitle: "Wissenschaftlich fundiert. Verständlich. Praxisnah.",
+    headline: [
+      { text: "Gesundheitswissen,", tone: "default" },
+      { text: "das verstanden wird.", tone: "accent" },
+    ],
+    subtitle: "Medical Writing & Fachberatung von einer Biochemikerin.",
     body: [
-      "Medical Writing für Newsletter, Blogs, Soziale Medien und Websites.",
-      "Als Biochemikerin übersetze ich Fachsprache in verständliche, zielgruppengerechte Texte, damit Ihre Kundinnen und Kunden verstehen, worum es geht. Ergänzend unterstütze ich Unternehmen mit fachlicher Beratung und der Entwicklung verständlicher Gesundheitsangebote.",
+      "Ich übersetze biochemisches Fachwissen in Texte und Konzepte, die Ihre Kundinnen und Kunden wirklich verstehen – fachlich korrekt, klar formuliert und passend zu Ihrer Marke.",
+    ],
+    proofs: [
+      "Biochemikerin B.Sc. & Heilpraktikerin",
+      "Wissenschaftlich fundiert",
+      "Für Unternehmen, Praxen & Labore",
     ],
     ctaLabel: "Medical Writing anfragen",
-    competenceLine: "Medical Writing · Fachberatung · Konzeptentwicklung · Biochemie",
+    secondaryCtaLabel: "Leistungen ansehen",
     tile: {
       blocks: [
         {
+          icon: "writing",
           title: "Medical Writing",
-          subtitle: "Wissenschaftliche Inhalte, die ankommen.",
+          subtitle: "Texte, die ankommen.",
           items: [
-            "Newsletter, Blogs, Soziale Medien und Websites",
-            "Fachsprache verständlich und zielgruppengerecht übersetzen",
-            "Wissenschaftlich fundierte Texte mit echtem Mehrwert",
+            "Blogartikel, Newsletter, Social Media & Websites",
+            "Fachsprache zielgruppengerecht übersetzt",
+            "Wissenschaftlich fundiert statt Halbwissen",
           ],
         },
         {
+          icon: "beratung",
           title: "Fachberatung",
-          subtitle: "Wissen einordnen. Angebote weiterentwickeln.",
+          subtitle: "Wissen einordnen. Angebote schärfen.",
           items: [
-            "Wissenschaftliche Fragen einordnen",
+            "Wissenschaftliche Fragen fundiert einordnen",
             "Gesundheitsangebote weiterentwickeln",
-            "Fachinhalte verständlich vermitteln",
+            "Fachinhalte für Teams verständlich aufbereiten",
           ],
         },
       ],
-      footnote: "Für Gesundheitsunternehmen, Praxen, Labore und Fachpersonen.",
     },
   },
   leistungen: {
@@ -886,12 +896,14 @@ export const b2b = {
     medicalWriting: {
       title: "Medical Writing",
       subtitle: "Wissenschaftlich fundierte Inhalte, klar und zielgruppengerecht.",
-      body: "Für Newsletter, Blogs, Social Media, Websites und Produkttexte.",
+      formatsLabel: "Formate",
+      formats: ["Newsletter", "Blogartikel", "Social Media", "Websites", "Produkttexte"],
+      ctaLabel: "Text anfragen",
     },
     blog: {
       eyebrow: "Blog",
       text: "Fachwissen zu Schleimhäuten & chronischen Erkrankungen.",
-      badge: "Coming Soon",
+      badge: "Bald verfügbar",
     },
     beratung: {
       title: "Fachliche Beratung",
@@ -907,26 +919,30 @@ export const b2b = {
   },
   zusammenarbeit: {
     eyebrow: "Zusammenarbeit",
-    title: "Flexible Zusammenarbeit. Klar definierte Leistungen.",
+    title: "Flexible Zusammenarbeit. Klare Preise.",
     intro:
       "Individuelle, wissenschaftlich fundierte Unterstützung – von professionellem Medical Writing bis zur Konzeptentwicklung.",
     rows: [
       {
+        icon: "writing",
         title: "Medical Writing",
         body: "Wissenschaftliche Texte für Newsletter, Blogs, Social Media, Websites u. v. m.",
         price: "ab 60 €/Std.",
       },
       {
+        icon: "beratung",
         title: "Fachberatung & wissenschaftliches Sparring",
         body: "Fundierte Einordnung, Beantwortung konkreter Fachfragen und Austausch auf Augenhöhe.",
         price: "120 €/Std.",
       },
       {
+        icon: "konzept",
         title: "Konzeptentwicklung",
         body: "Entwicklung individueller Gesundheits-, Ernährungs- und Präventionskonzepte.",
         price: "ab 250 €",
       },
       {
+        icon: "training",
         title: "Ernährungs- und Trainingskonzepte",
         body: "Praxisnahe Konzepte für Leistung, Regeneration und Wohlbefinden – individuell und zielorientiert.",
         price: "Individuelles Angebot",
@@ -934,7 +950,7 @@ export const b2b = {
     ],
     priceNote:
       "Alle Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).",
-    processLabel: "So arbeiten wir zusammen:",
+    processLabel: "So arbeiten wir zusammen",
     process: ["Anliegen klären", "Umfang & Angebot abstimmen", "Fachliche Umsetzung"],
   },
   kontakt: {
